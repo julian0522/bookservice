@@ -10,6 +10,7 @@ import java.util.List;
 
 import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PatchMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
@@ -49,5 +50,10 @@ public class BookController {
     @DeleteMapping("/{isbn}")
     public void deleteBook(@PathVariable String isbn){
         bookService.deleteBook(isbn);
+    }
+
+    @PatchMapping("/{isbn}")
+    public Book readingBook(@PathVariable String isbn){
+        return bookService.readingBook(isbn);
     }
 }

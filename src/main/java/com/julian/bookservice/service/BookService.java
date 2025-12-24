@@ -10,4 +10,5 @@ public interface BookService {
     Book createBook(Book book);
     Book updateBook(String isbn,Book book);
     void deleteBook(String isbn);
+    Book readingBook(String isbn);
 }

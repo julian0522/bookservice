@@ -4,14 +4,9 @@ public class Book {
     private String isbn;
     private String title;
     private String author;
+    private boolean read = false;
 
     public Book() {
-    }
-
-    public Book(String isbn, String title, String author) {
-        this.isbn = isbn;
-        this.title = title;
-        this.author = author;
     }
 
     public String getIsbn() {
@@ -26,6 +21,10 @@ public class Book {
         return author;
     }
 
+    public boolean getRead() {
+        return read;
+    }
+
     public void setIsbn(String isbn) {
         this.isbn = isbn;
     }
@@ -36,5 +35,9 @@ public class Book {
 
     public void setAuthor(String author) {
         this.author = author;
+    }
+
+    public void setRead(Boolean read) {
+        this.read = read;
     }
 }
